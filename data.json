@@ -1,0 +1,32 @@
+[
+    
+     {
+        "nome": "Python",
+        " ano": 1991,
+        "link": "https://www.python.org/",
+        "descricao": "Python é uma linguagem de programação de alto nível, interpretada e de tipagem dinâmica.",
+        "autor": "Guido van Rossum"
+    },
+    {
+        "nome": "JavaScript",
+        " ano " :1995,
+        "link": "https://www.javascript.com/",
+        "descricao": "JavaScript é usada para páginas dinâmicas, aplicações web e servidores.",
+        "autor": "Brendan Eich"
+    },
+    {
+        "nome": "Java",
+        " ano" :1992,
+        "link": "https://www.java.com/",
+        "descricao": "Java é uma linguagem orientada a objetos multiplataforma.",
+        "autor": "James Gosling"
+    },
+    {
+        "nome": "C++",
+        " ano": 1985,
+        "link": "https://www.cprogramming.com/",
+        "descricao": "C++ é uma linguagem poderosa usada em sistemas, jogos e software de alto desempenho.",
+        "autor": "Bjarne Stroustrup"
+    }
+
+]

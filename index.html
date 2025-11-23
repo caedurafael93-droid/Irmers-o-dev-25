@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Projeto dev</title>
+</head>
+<body>
+    <header>
+        <h1>Linguagens de Programação — Links Oficiais</h1>
+        <div>
+            <input type="text" placeholder="Digite uma linguagem de programação">
+            <button id="botao-busca">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <article>
+            <a href="https://www.python.org/">
+                <h2>Python</h2>
+            </a>
+            <p>
+                Python é uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.
+            </p>
+            <p><strong>Autor:</strong> Guido van Rossum</p>
+        </article>
+
+        <article>
+            <a href="https://www.javascript.com/">
+                <h2>JavaScript</h2>
+            </a>
+            <p>
+                JavaScript é uma linguagem de programação interpretada de alto nível por característica, junto com HTML e CSS, é uma das três principais tecnologias da World Wide Web.
+            </p>
+            <p><strong>Autor:</strong> Brendan Eich</p>
+        </article>
+
+        <article>
+            <a href="https://www.java.com/">
+                <h2>Java</h2>
+            </a>
+            <p>
+                Java é uma linguagem de programação e plataforma computacional lançada pela primeira vez pela Sun Microsystems em 1995.
+            </p>
+            <p><strong>Autor:</strong> James Gosling</p>
+        </article>
+
+        <article>
+            <a href="https://www.cprogramming.com/">
+                <h2>C++</h2>
+            </a>
+            <p>
+                C++ é uma linguagem de programação de nível médio com recursos de programação de baixo e alto nível.
+            </p>
+            <p><strong>Autor:</strong> Bjarne Stroustrup</p>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">
+            <p>Brasil</p>
+        </div>
+        <ul class="footer-links">
+            <li>
+                <a href="https://github.com/seu-usuario">Github</a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/seu-perfil">Linkedin</a>
+            </li>
+            <li>
+                <a href="https://www.alura.com.br">alura</a>
+            </li>
+            <li>
+                
+            </li>
+        </ul>
+    </footer>
+
+    <script>
+
+        function inciarBusca() {
+            const input = document.querySelector('header input');
+            const filter = input.value.toLowerCase();
+            const articles = document.querySelectorAll('main article');
+
+            articles.forEach(article => {
+                const title = article.querySelector('h2').textContent.toLowerCase();
+                if (title.includes(filter)) {
+                    article.style.display = '';
+                } else {
+                    article.style.display = 'none';
+                }
+            });
+        }
+
+        document.getElementById('botao-busca').addEventListener('click', inciarBusca);
+
+        document.querySelector('header input').addEventListener('keyup', function(event) {
+            if (event.key === 'Enter') {
+                inciarBusca();
+            }
+        });
+    </script> 
+</body>
+</html>
